@@ -31,4 +31,4 @@ WHERE sku_id = 10001
   AND available >= 1;
 ```
 
-因此对于极端热点场景，可以将有限额度提前加载到 Redis 中，使用 Redis 进行库存预扣减
+因此对于极端热点场景，可以将有限额度提前加载到 Redis 中，使用 Redis 进行库存预扣减，降低 MySQL 压力，防止性能
